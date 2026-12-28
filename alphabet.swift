@@ -1,4 +1,4 @@
-let n = 3
+let n = 4
 
 for i in stride(from: n, through: 1, by: -1) {
     print(String(repeating: " top ", count: i))
