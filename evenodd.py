@@ -9,4 +9,6 @@ def check_odd_even(num):
 
 number = int(input("Enter a number: "))
 
+# Even or Not 
+
 print(f"{number} is {check_odd_even(number)}.")
