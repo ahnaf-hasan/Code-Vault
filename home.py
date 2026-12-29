@@ -8,6 +8,6 @@ print("    | []   |")
 print("    |      |")
 print("    |  __  |")
 print("    | |  | |")
-print("    |_|__|_|")
+print("    |_| I|_|")
 print()
 
